@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>leadscout-pl — local lead-gen keyword research</title>
+<style>
+  :root {
+    --bg: #0f1115;
+    --panel: #171a21;
+    --text: #e8eaed;
+    --muted: #9aa1ac;
+    --accent: #4f8cff;
+    --border: #262b35;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.6;
+  }
+  .wrap {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 64px 24px 96px;
+  }
+  header { margin-bottom: 48px; }
+  .kicker {
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    font-size: 12px;
+    color: var(--accent);
+    font-weight: 600;
+    margin-bottom: 12px;
+  }
+  h1 {
+    font-size: 32px;
+    margin: 0 0 12px;
+    letter-spacing: -0.01em;
+  }
+  .lead {
+    color: var(--muted);
+    font-size: 17px;
+    max-width: 60ch;
+  }
+  section { margin-top: 40px; }
+  h2 {
+    font-size: 15px;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--muted);
+    margin-bottom: 16px;
+    font-weight: 600;
+  }
+  .card {
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 20px 24px;
+    margin-bottom: 12px;
+  }
+  .card h3 {
+    margin: 0 0 6px;
+    font-size: 16px;
+  }
+  .card p {
+    margin: 0;
+    color: var(--muted);
+    font-size: 14.5px;
+  }
+  .grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+  }
+  @media (max-width: 600px) {
+    .grid { grid-template-columns: 1fr; }
+  }
+  .tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 16px;
+  }
+  .tag {
+    background: var(--panel);
+    border: 1px solid var(--border);
+    color: var(--muted);
+    font-size: 13px;
+    padding: 5px 12px;
+    border-radius: 999px;
+  }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  footer {
+    margin-top: 64px;
+    padding-top: 24px;
+    border-top: 1px solid var(--border);
+    color: var(--muted);
+    font-size: 13px;
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="kicker">Performance marketing / local lead generation</div>
+    <h1>leadscout-pl</h1>
+    <p class="lead">
+      A small research project for planning local-service lead-generation
+      campaigns across the Polish market — figuring out, before a single
+      złoty is spent on ads, which city/niche combinations have search
+      economics that actually work.
+    </p>
+  </header>
+
+  <section>
+    <h2>What this is</h2>
+    <div class="card">
+      <h3>Pre-launch unit-economics research</h3>
+      <p>
+        Local service businesses (towing, plumbing, locksmiths, pest control,
+        and similar trades) buy phone-call leads. Whether a given city/niche
+        is worth running ads in depends on one simple comparison: what a click
+        there costs vs. what the resulting lead is worth. This project checks
+        that systematically, city by city, niche by niche, using the
+        Google Ads Keyword Planner data set — rather than guessing or
+        spot-checking a handful of markets by hand.
+      </p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Scope</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>~50 cities</h3>
+        <p>Mid-size and smaller Polish cities, where competition for local-service ad clicks tends to be lower than in the largest metros.</p>
+      </div>
+      <div class="card">
+        <h3>~10 niches</h3>
+        <p>Local service categories with clear, one-call-to-order economics — towing, plumbing, locksmiths, and similar.</p>
+      </div>
+      <div class="card">
+        <h3>Two keyword sets</h3>
+        <p>Polish-only queries, and an extended set including Ukrainian, Russian and English keyword variants.</p>
+      </div>
+      <div class="card">
+        <h3>Per-niche thresholds</h3>
+        <p>Each niche carries its own assumed resale price and conversion rate, so every result is judged against real, niche-specific unit economics.</p>
+      </div>
+    </div>
+    <div class="tags">
+      <span class="tag">Google Ads API</span>
+      <span class="tag">Keyword Plan historical metrics</span>
+      <span class="tag">Python</span>
+      <span class="tag">Poland</span>
+    </div>
+  </section>
+
+  <section>
+    <h2>Code</h2>
+    <div class="card">
+      <h3>Open source, in progress</h3>
+      <p>
+        The tool itself lives on GitHub: see the repository for the script,
+        the input format, and setup instructions.
+      </p>
+    </div>
+  </section>
+
+  <footer>
+    leadscout-pl — a personal research project, not a commercial product.
+  </footer>
+</div>
+</body>
+</html>
